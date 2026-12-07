@@ -1,0 +1,3 @@
+[submodule "original_paper_code"]
+	path = original_paper_code
+	url = https://github.com/Sandwichyy/irreducible.git
